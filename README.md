@@ -1,12 +1,14 @@
-\# Grocery Store Simulator (Unity Game)
+TEAM MEMBERS:ANUPAMA B, DEVIKA DIVYAN, DEVIKA R,NEHA A PILLAI, SHEFNA S
+
+
+1. Grocery Store Simulator (Unity Game)
 
 
 
 A store-management simulation game built with Unity. The player manages a grocery store by ordering stock, organizing shelves, serving customers, and completing billing transactions while maintaining store efficiency.
 
 
-
-\## Gameplay Summary
+2. Gameplay Summary
 
 Players control a character in a grocery store and must:
 
@@ -22,7 +24,7 @@ Players control a character in a grocery store and must:
 
 
 
-\## Player Controls
+3. Player Controls
 
 \*\*Movement (Keyboard):\*\*
 
@@ -42,7 +44,7 @@ Players control a character in a grocery store and must:
 
 
 
-\## Game Modules
+4. Game Modules
 
 \- Player Control System: Handles movement and interactions
 
@@ -58,7 +60,7 @@ Players control a character in a grocery store and must:
 
 
 
-\## Technologies Used
+5. Technologies Used
 
 \- Game Engine: Unity
 
@@ -68,7 +70,7 @@ Players control a character in a grocery store and must:
 
 
 
-\## System Requirements
+6. System Requirements
 
 \- Minimum 4 GB RAM
 
@@ -80,7 +82,7 @@ Players control a character in a grocery store and must:
 
 
 
-\## Screenshots
+7. Screenshots Folder Content
 
 !\[Start Buttons](screenshots/gameplay-1.png)
 
@@ -101,10 +103,4 @@ Players control a character in a grocery store and must:
 
 
 
-
-
-
-\## Documentation
-
-\[Project Report](docs/Grocery Shopping game report.pdf)
 
