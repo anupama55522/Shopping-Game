@@ -1,106 +1,94 @@
-TEAM MEMBERS:ANUPAMA B, DEVIKA DIVYAN, DEVIKA R,NEHA A PILLAI, SHEFNA S
+# 🛒 Grocery Store Simulator (Unity Game)
 
+A store-management simulation game built using Unity, where players take on the role of a grocery store manager. The objective is to efficiently run daily store operations such as stocking items, serving customers, and completing billing transactions.
 
-1. Grocery Store Simulator (Unity Game)
+---
 
+## 👥 Team Members
 
+- Anupama B  
+- Devika Divyan  
+- Devika R  
+- Neha A Pillai  
+- Shefna S  
 
-A store-management simulation game built with Unity. The player manages a grocery store by ordering stock, organizing shelves, serving customers, and completing billing transactions while maintaining store efficiency.
+---
 
+## 🎮 Gameplay Overview
 
-2. Gameplay Summary
+In **Grocery Store Simulator**, players control a character inside a grocery store environment and perform key management tasks, including:
 
-Players control a character in a grocery store and must:
+- Navigating the store
+- Ordering grocery stock
+- Organizing shelves
+- Serving customers
+- Handling billing transactions
 
+The game focuses on time management, efficiency, and multitasking skills.
 
+---
 
-\- Navigate the store
+## 🕹️ Player Controls
 
-\- Order and stock grocery items
+### ⌨️ Movement (Keyboard)
+- **Right Arrow** → Move Right  
+- **Left Arrow** → Move Left  
+- **Up Arrow** → Move Forward  
+- **Down Arrow** → Move Backward  
 
-\- Serve customers
+### 🖱️ Interaction (Mouse)
+- Select and drag items to shelves or billing counter  
 
-\- Complete billing transactions
+---
 
+## ⚙️ Game Modules
 
+The project is structured into the following core systems:
 
-3. Player Controls
+- **Player Control System**  
+  Handles player movement and interaction within the environment  
 
-\*\*Movement (Keyboard):\*\*
+- **Stock Ordering System**  
+  Allows players to select and order grocery items  
 
-\- Right Arrow → move right
+- **Shelf Stocking System**  
+  Enables placement and organization of items on shelves  
 
-\- Left Arrow → move left
+- **Customer System**  
+  Simulates customer movement and behavior  
 
-\- Up Arrow → move forward
+- **Billing System**  
+  Manages item scanning and score updates  
 
-\- Down Arrow → move backward
+- **Instruction System**  
+  Provides in-game guidance and instructions  
 
+---
 
+## 🛠️ Technologies Used
 
-\*\*Interaction (Mouse):\*\*
+- **Game Engine:** Unity  
+- **Programming Language:** C#  
+- **Platform:** Windows  
 
-\- Select and drag items to shelves or billing counter
+---
 
+## 💻 System Requirements
 
+- Minimum **4 GB RAM**  
+- **Intel i5 processor** or equivalent  
+- **Keyboard and Mouse**  
+- **Windows OS**  
 
-4. Game Modules
+---
 
-\- Player Control System: Handles movement and interactions
+## 📸 Screenshots
 
-\- Stock Ordering System: Select and order grocery items
-
-\- Shelf Stocking System: Place items on shelves
-
-\- Customer System: Simulates customer behavior
-
-\- Billing System: Scans items and updates score
-
-\- Instruction System: Shows guidance and instructions
-
-
-
-5. Technologies Used
-
-\- Game Engine: Unity
-
-\- Programming Language: C#
-
-\- Platform: Windows
-
-
-
-6. System Requirements
-
-\- Minimum 4 GB RAM
-
-\- Intel i5 processor or equivalent
-
-\- Keyboard and mouse
-
-\- Windows OS
-
-
-
-7. Screenshots Folder Content
-
-!\[Start Buttons](screenshots/gameplay-1.png)
-
-!\[user manual](screenshots/gameplay-2.png)
-
-!\[Counter section](screenshots/gameplay-3.png)
-
-!\[order items](screenshots/gameplay-4.png)
-
-!\[delivery package](screenshots/gameplay-5.png)
-
-!\[placing items](screenshots/gameplay-6.png)
-
-!\[customer movement](screenshots/gameplay-7.png)
-
-
-
-
-
-
+![Start Buttons](Screenshots/gameplay-1.png)  
+![User Manual](Screenshots/gameplay-2.png)  
+![Counter Section](Screenshots/gameplay-3.png)  
+![Order Items](Screenshots/gameplay-4.png)  
+![Delivery Package](Screenshots/gameplay-5.png)  
+![Placing Items](Screenshots/gameplay-6.png)  
+![Customer Movement](Screenshots/gameplay-7.png)  
 
